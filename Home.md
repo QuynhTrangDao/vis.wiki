@@ -6,7 +6,7 @@ To install the base **vis** library, use:
 
 - Directly from source (recommended):
     ```
-    git clone https://github.com/ngoxuanphong/ENV.git
+    git clone https://github.com/ngoxuanphong/vis.git
     cd vis
     pip install -r requirements.txt
     ```
