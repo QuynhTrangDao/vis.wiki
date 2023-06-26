@@ -25,14 +25,14 @@ def Agent(state, agent_data):
 [Example](https://github.com/ngoxuanphong/ENV/tree/main/Agent)
 ### Import one env
 ```python
-from setup import make
-env = make('SushiGo')
+import env
+env.make('SushiGo')
 ```
 More env please read [Environments](https://github.com/ngoxuanphong/ENV/wiki/Environments)
 ### Run multiple matches of a environment
 ```python
-env = make('SushiGo)
-count_win, agent_data = env.numba_main_2(Agent, count_game_train = 1, agent_data = [0], level = 0)
+make('SushiGo')
+count_win, agent_data = env.run(Agent)
 ```
 
 |Var|Type|Description|
